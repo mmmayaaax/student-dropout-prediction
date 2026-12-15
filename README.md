@@ -18,3 +18,9 @@ https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+su
 - Scikit-learn
 - Matplotlib
 - Seaborn
+
+## How to Run
+1. Download the repository files.
+2. Open Student_Dropout_Prediction.ipynb in Google Colab.
+3. Upload data.csv when prompted.
+4. Run the notebook cells from top to bottom.
